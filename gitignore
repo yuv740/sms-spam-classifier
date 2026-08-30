@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & artifacts (uncomment if you do NOT want the CSV in the repo)
+# *.csv
+
+# OS
+.DS_Store
